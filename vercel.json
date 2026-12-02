@@ -1,0 +1,9 @@
+{
+  "redirects": [
+    {
+      "source": "/(.*)",
+      "destination": "http://43.205.189.185",
+      "permanent": false
+    }
+  ]
+}
