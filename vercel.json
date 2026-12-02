@@ -1,6 +1,10 @@
 {
   "rewrites": [
     {
+      "source": "/",
+      "destination": "http://43.205.189.185/"
+    },
+    {
       "source": "/:path*",
       "destination": "http://43.205.189.185/:path*"
     }
